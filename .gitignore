@@ -1,0 +1,24 @@
+# OS-specific
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_save
+
+# Data (don’t push raw MRI data to GitHub!)
+data/
+results/
+
+# Virtual environments
+venv/
+.env/
+.venv/
